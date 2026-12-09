@@ -1,9 +1,12 @@
 (() => {
+  const THEME_KEY = "jquant-theme";
   const header = document.getElementById("siteHeader");
   const menuToggle = document.getElementById("menuToggle");
   const mobileNav = document.getElementById("mobileNav");
+  const themeColorMeta = document.getElementById("themeColorMeta");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const desktopQuery = window.matchMedia("(min-width: 860px)");
+  const systemDarkQuery = window.matchMedia("(prefers-color-scheme: dark)");
 
   const setHeaderState = () => {
     if (!header) return;
@@ -41,6 +44,65 @@
     window.addEventListener("keydown", (event) => {
       if (event.key === "Escape") closeMenu();
     });
+  }
+
+  const getStoredTheme = () => {
+    try {
+      const value = localStorage.getItem(THEME_KEY);
+      return value === "light" || value === "dark" ? value : null;
+    } catch (error) {
+      return null;
+    }
+  };
+
+  const storeTheme = (theme) => {
+    try {
+      localStorage.setItem(THEME_KEY, theme);
+    } catch (error) {
+      /* ignore quota / private mode */
+    }
+  };
+
+  const systemTheme = () => (systemDarkQuery.matches ? "dark" : "light");
+
+  const syncThemeControls = (theme) => {
+    const nextLabel = theme === "dark" ? "Switch to light appearance" : "Switch to dark appearance";
+    document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+      button.setAttribute("aria-label", nextLabel);
+      button.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+    });
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute("content", theme === "dark" ? "#0F141C" : "#E8EEF4");
+    }
+  };
+
+  const applyTheme = (theme) => {
+    document.documentElement.setAttribute("data-theme", theme);
+    document.documentElement.style.colorScheme = theme;
+    syncThemeControls(theme);
+  };
+
+  const initialTheme = getStoredTheme() || systemTheme();
+  applyTheme(initialTheme);
+
+  document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      const next = current === "dark" ? "light" : "dark";
+      storeTheme(next);
+      applyTheme(next);
+    });
+  });
+
+  const onSystemThemeChange = () => {
+    if (getStoredTheme()) return;
+    applyTheme(systemTheme());
+  };
+
+  if (typeof systemDarkQuery.addEventListener === "function") {
+    systemDarkQuery.addEventListener("change", onSystemThemeChange);
+  } else if (typeof systemDarkQuery.addListener === "function") {
+    systemDarkQuery.addListener(onSystemThemeChange);
   }
 
   if (!reduceMotion && "IntersectionObserver" in window) {
