@@ -3,6 +3,7 @@
   const menuToggle = document.getElementById("menuToggle");
   const mobileNav = document.getElementById("mobileNav");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const desktopQuery = window.matchMedia("(min-width: 860px)");
 
   const setHeaderState = () => {
     if (!header) return;
@@ -65,24 +66,45 @@
     });
   }
 
-  // Subtle portrait parallax on large screens only
   const portrait = document.querySelector(".hero-portrait");
   const heroVisual = document.querySelector(".hero-visual");
-  if (!reduceMotion && portrait && heroVisual && window.matchMedia("(min-width: 860px)").matches) {
-    let frame = 0;
-    const onMove = (event) => {
-      if (frame) return;
-      frame = window.requestAnimationFrame(() => {
-        const rect = heroVisual.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width - 0.5;
-        const y = (event.clientY - rect.top) / rect.height - 0.5;
-        portrait.style.transform = `scale(1.05) translate(${x * -8}px, ${y * -6}px)`;
-        frame = 0;
-      });
-    };
-    heroVisual.addEventListener("pointermove", onMove);
-    heroVisual.addEventListener("pointerleave", () => {
-      portrait.style.transform = "scale(1.04) translate(0, 0)";
+  let frame = 0;
+  let parallaxBound = false;
+
+  const onMove = (event) => {
+    if (frame || !portrait || !heroVisual) return;
+    frame = window.requestAnimationFrame(() => {
+      const rect = heroVisual.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - 0.5;
+      const y = (event.clientY - rect.top) / rect.height - 0.5;
+      portrait.style.transform = `scale(1.04) translate(${x * -8}px, ${y * -6}px)`;
+      frame = 0;
     });
+  };
+
+  const onLeave = () => {
+    if (!portrait) return;
+    portrait.style.transform = "scale(1.02) translate(0, 0)";
+  };
+
+  const bindParallax = () => {
+    if (reduceMotion || !portrait || !heroVisual) return;
+    if (desktopQuery.matches && !parallaxBound) {
+      heroVisual.addEventListener("pointermove", onMove);
+      heroVisual.addEventListener("pointerleave", onLeave);
+      parallaxBound = true;
+    } else if (!desktopQuery.matches && parallaxBound) {
+      heroVisual.removeEventListener("pointermove", onMove);
+      heroVisual.removeEventListener("pointerleave", onLeave);
+      portrait.style.transform = "";
+      parallaxBound = false;
+    }
+  };
+
+  bindParallax();
+  if (typeof desktopQuery.addEventListener === "function") {
+    desktopQuery.addEventListener("change", bindParallax);
+  } else if (typeof desktopQuery.addListener === "function") {
+    desktopQuery.addListener(bindParallax);
   }
 })();
