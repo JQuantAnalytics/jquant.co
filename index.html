@@ -1,701 +1,407 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jason T. Arnold | Crypto & Digital Assets Strategist — jquant.co</title>
-  <meta name="description" content="Jason T. Arnold — Director of Crypto & Digital Assets at VentureDNA. 8+ years scaling blockchain ecosystems from pre-launch to $70B+ market cap across top-tier protocols.">
-
-  <!-- Canonical -->
+  <title>Jason T. Arnold | Ecosystem Strategy, Digital Assets &amp; AI — jquant.co</title>
+  <meta name="description" content="Jason T. Arnold — ecosystem strategist and digital assets advisor. Scaled protocols from pre-launch to $70B+ market cap. Now advising founders and building autonomous AI and quantitative systems at JQuant Analytics.">
   <link rel="canonical" href="https://jquant.co">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jquant.co">
-  <meta property="og:title" content="Jason T. Arnold | Crypto & Digital Assets Strategist">
-  <meta property="og:description" content="8+ years building and scaling top-tier blockchain ecosystems. $70B+ peak market cap. $20B+ TVL. 100+ projects recruited.">
+  <meta property="og:title" content="Jason T. Arnold | Ecosystem Strategy, Digital Assets &amp; AI">
+  <meta property="og:description" content="I scale protocols into self-sustaining ecosystems. $70B+ peak market cap. $20B+ TVL. 100+ projects recruited. Open to ambitious full-time and advisory work.">
   <meta property="og:image" content="https://jquant.co/profile.jpg">
   <meta property="og:site_name" content="jquant.co">
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@jquant_">
   <meta name="twitter:creator" content="@jquant_">
-  <meta name="twitter:title" content="Jason T. Arnold | Crypto & Digital Assets Strategist">
-  <meta name="twitter:description" content="8+ years building and scaling top-tier blockchain ecosystems. $70B+ peak market cap. $20B+ TVL. 100+ projects recruited.">
+  <meta name="twitter:title" content="Jason T. Arnold | Ecosystem Strategy, Digital Assets &amp; AI">
+  <meta name="twitter:description" content="I scale protocols into self-sustaining ecosystems. $70B+ peak market cap. $20B+ TVL. 100+ projects recruited.">
   <meta name="twitter:image" content="https://jquant.co/profile.jpg">
+
+  <meta name="theme-color" content="#E8EEF4">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⬡</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=editorial3">
 </head>
 <body>
-  <!-- Reading Progress Bar -->
-  <div class="progress-bar" id="progressBar"></div>
-
-  <!-- Noise Overlay -->
-  <div class="noise"></div>
-
-  <!-- Global Mesh Animation -->
-  <div class="global-mesh" id="globalMesh"></div>
-
-  <!-- Floating Nav -->
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#hero" class="nav-logo">JTA</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#highlights">Impact</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Switch to light mode">
-          <svg class="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#highlights">Impact</a>
-    <a href="#contact">Contact</a>
+  <div class="atmosphere" aria-hidden="true">
+    <div class="atmosphere-wash"></div>
+    <div class="atmosphere-grain"></div>
   </div>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <canvas class="hero-canvas" id="heroCanvas"></canvas>
-    <div class="hero-glow hero-glow-1"></div>
-    <div class="hero-glow hero-glow-2"></div>
-    <div class="hero-glow hero-glow-3"></div>
-    <div class="hero-content">
-      <div class="hero-profile" data-animate="fade-up">
-        <img src="profile.jpg" alt="Jason T. Arnold" class="hero-avatar" width="96" height="96">
-        <div class="hero-badge" id="heroBadge">
-          <span class="badge-dot"></span>
-          Available for strategic advisory
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-name">Jason T. Arnold</span>
+        <span class="brand-loc">CHI</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#work"><span class="nav-num">01</span>Work</a>
+        <a href="#labs"><span class="nav-num">02</span>Labs</a>
+        <a href="#about"><span class="nav-num">03</span>About</a>
+        <a href="#contact"><span class="nav-num">04</span>Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="mailto:jasontimothyarnold@gmail.com" class="btn btn-solid">Get in touch</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <nav aria-label="Mobile">
+      <a href="#work"><span>01</span>Work</a>
+      <a href="#labs"><span>02</span>Labs</a>
+      <a href="#about"><span>03</span>About</a>
+      <a href="#contact"><span>04</span>Contact</a>
+    </nav>
+    <a href="mailto:jasontimothyarnold@gmail.com" class="btn btn-solid btn-block">Get in touch</a>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-brand">
+      <div class="hero-copy">
+        <p class="hero-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          JQuant Analytics · Open to full-time &amp; selective advisory
+        </p>
+        <h1 id="hero-brand" class="hero-brand">Jason T. Arnold</h1>
+        <p class="hero-lede">
+          I scale protocols into self-sustaining ecosystems — from pre-launch strategy to $70B+ market cap, institutional capital, and the economic flywheels that keep networks alive.
+        </p>
+        <div class="hero-actions">
+          <a href="mailto:jasontimothyarnold@gmail.com" class="text-link">Email</a>
+          <a href="https://linkedin.com/in/jasontarnold" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn</a>
+          <a href="https://x.com/jquant_" target="_blank" rel="noopener noreferrer" class="text-link">X @jquant_</a>
+          <a href="https://t.me/JQuantAnalytics" target="_blank" rel="noopener noreferrer" class="text-link">Telegram</a>
         </div>
       </div>
-      <span class="hero-eyebrow" data-animate="fade-up" data-delay="80">🇺🇸 Chicago, IL &nbsp;·&nbsp; Web3 &nbsp;·&nbsp; Digital Assets</span>
-      <h1 class="hero-name" data-animate="fade-up" data-delay="150" data-text="Jason T. Arnold">
-        Jason T. Arnold
-      </h1>
-      <p class="hero-title" data-animate="fade-up" data-delay="250">
-        Director of Crypto & Digital Assets
-      </p>
-      <div class="hero-divider" data-animate="fade-up" data-delay="300"></div>
-      <p class="hero-subtitle" data-animate="fade-up" data-delay="350">
-        <span class="typewriter" id="typewriter"></span><span class="typewriter-cursor"></span>
-      </p>
-      <div class="hero-cta" data-animate="fade-up" data-delay="400">
-        <a href="#contact" class="btn btn-primary" id="ctaPrimary">Get in Touch</a>
-        <a href="#experience" class="btn btn-ghost">View Experience</a>
+      <div class="hero-visual">
+        <img
+          src="profile.jpg"
+          alt="Portrait of Jason T. Arnold"
+          width="800"
+          height="800"
+          fetchpriority="high"
+          class="hero-portrait"
+        >
+        <div class="hero-visual-meta">
+          <span>Chicago, IL</span>
+          <span>Web3 · Fintech · AI</span>
+        </div>
       </div>
-      <div class="hero-socials" data-animate="fade-up" data-delay="500">
-        <a href="https://linkedin.com/in/jasontarnold" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        </a>
-        <a href="https://x.com/jquant_" target="_blank" rel="noopener" aria-label="X / Twitter">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </a>
-        <a href="https://jquant.co/#contact" aria-label="Contact">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="scroll-indicator" data-animate="fade-up" data-delay="600" id="scrollIndicator">
-      <span class="scroll-label">Scroll</span>
-      <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 5v14M5 12l7 7 7-7"/>
-      </svg>
-    </div>
-  </section>
+    </section>
 
-  <!-- About Section -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-label" data-animate="fade-up">01 / About</div>
-      <div class="about-grid">
-        <div class="about-text-wrapper" data-animate="fade-up" data-delay="100">
-          <div class="about-text">
-            <div class="about-profile-row">
-              <div class="about-avatar-wrapper" id="aboutAvatarWrapper">
-                <img src="profile.jpg" alt="Jason T. Arnold" class="about-avatar" id="aboutAvatar">
-              </div>
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="section-intro">
+        <p class="section-index"><span>01</span> Work</p>
+        <h2 id="work-heading">Featured engagements</h2>
+        <p class="section-support">Operating seats across funds, L1s, and DeFi — plus the patent and product base underneath.</p>
+      </div>
+
+      <div class="work-list">
+        <article class="work-feature" data-reveal>
+          <div class="work-feature-top">
+            <div class="work-identity">
+              <div class="work-logo work-logo-mark" aria-hidden="true">JQ</div>
               <div>
-                <h2>Ecosystem strategist scaling Web3's most ambitious protocols.</h2>
+                <h3>JQuant Analytics</h3>
+                <p class="work-role">Digital Assets &amp; Executive Advisor · Investor &amp; AI Builder</p>
               </div>
             </div>
-            <p>
-              I'm a blockchain ecosystem strategist and business development specialist with 8+ years of experience driving growth for top-tier crypto protocols and digital asset ventures. From pre-launch strategy to post-TGE ecosystem expansion, I've helped build and scale projects that collectively represent over $70B in peak market capitalization.
-            </p>
-            <p>
-              My work spans the full lifecycle — recruiting validators and infrastructure partners, forging strategic alliances with exchanges and market makers, and advising on go-to-market strategy for Layer 1/Layer 2 networks. I bring a rare combination of deep technical fluency (CS degree, patent research background) and high-level strategic thinking to every engagement.
-            </p>
+            <p class="work-dates">Jan 2026 — Present</p>
           </div>
-        </div>
-        <div class="about-stats" data-animate="fade-up" data-delay="200" data-animate-stagger>
-          <div class="stat-card">
-            <span class="stat-number" data-count="8">0</span><span class="stat-suffix">+</span>
-            <span class="stat-label">Years in Crypto</span>
+          <p class="work-summary">
+            Selective advisory and independent systems work after stepping back from full-time operating roles for family. Advising founders and allocators while shipping autonomous AI and quantitative tooling — ready to re-enter an ambitious team seat.
+          </p>
+          <ul class="work-points">
+            <li>Advising founders, institutional operators, and capital allocators on ecosystem design, tokenomics, GTM, capital formation, treasury, and multi-strategy liquidity.</li>
+            <li>Designing autonomous AI agent workflows, local LLM inference pipelines, and quantitative research tools across digital assets, derivatives, and commodities.</li>
+            <li>Looking to jump back into a full-time operating role with a team that prioritizes resilience, integrity, and measurable impact.</li>
+          </ul>
+          <dl class="metric-row">
+            <div>
+              <dt>Mode</dt>
+              <dd>Advisory + builds</dd>
+            </div>
+            <div>
+              <dt>Open to</dt>
+              <dd>Full-time return</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="work-feature" data-reveal>
+          <div class="work-feature-top">
+            <div class="work-identity">
+              <img src="images/venturedna/venturedna_icon.png" alt="" width="40" height="40" class="work-logo">
+              <div>
+                <h3>VentureDNA</h3>
+                <p class="work-role">Director of Crypto &amp; Digital Assets</p>
+              </div>
+            </div>
+            <p class="work-dates">Jun 2025 — Dec 2025</p>
           </div>
-          <div class="stat-card">
-            <span class="stat-number" data-count="100">0</span><span class="stat-suffix">+</span>
-            <span class="stat-label">Projects Recruited</span>
+          <p class="work-summary">
+            Built the firm’s digital asset vertical — investment strategy, portfolio construction, capital deployment, and institutional diligence for PE funds, family offices, and HNWIs.
+          </p>
+          <ul class="work-points">
+            <li>Architected crypto venture fund strategy blending institutional venture with crypto-native liquid and yield books.</li>
+            <li>Managed multi-strategy allocation across DeFi yield, venture, liquid trading, and opportunistic plays under strict risk controls.</li>
+            <li>Directed research and capital across AI × crypto, tokenized RWAs, DeFi infrastructure, and restaking — sourcing 50+ venture opportunities.</li>
+          </ul>
+          <dl class="metric-row">
+            <div>
+              <dt>Focus</dt>
+              <dd>Institutional allocation</dd>
+            </div>
+            <div>
+              <dt>Pipeline</dt>
+              <dd>50+ opportunities</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="work-feature" data-reveal>
+          <div class="work-feature-top">
+            <div class="work-identity">
+              <img src="images/thorchain/thorchain_icon.svg" alt="" width="40" height="40" class="work-logo">
+              <div>
+                <h3>THORChain</h3>
+                <p class="work-role">Head of Ecosystem</p>
+              </div>
+            </div>
+            <p class="work-dates">May 2024 — May 2025</p>
           </div>
-          <div class="stat-card">
-            <span class="stat-prefix">$</span><span class="stat-number" data-count="70">0</span><span class="stat-suffix">B+</span>
-            <span class="stat-label">Peak Market Cap</span>
+          <p class="work-summary">
+            Led strategic ecosystem development, institutional fundraising, M&amp;A negotiations, and capital operations for a leading cross-chain DeFi protocol.
+          </p>
+          <ul class="work-points">
+            <li>Personally raised ~$30M in commitments toward a $55M ecosystem development fund.</li>
+            <li>Directed development and rollout of THORChain’s App Layer to expand native network utility.</li>
+            <li>Structured Digital Asset Company SPV operations and public-market listing initiatives; led acquisition and liquidity negotiations.</li>
+          </ul>
+          <dl class="metric-row">
+            <div>
+              <dt>Raised</dt>
+              <dd>~$30M of $55M</dd>
+            </div>
+            <div>
+              <dt>Mandate</dt>
+              <dd>Ecosystem capital</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="work-feature" data-reveal>
+          <div class="work-feature-top">
+            <div class="work-identity">
+              <img src="images/near/near_icon.svg" alt="" width="40" height="40" class="work-logo">
+              <div>
+                <h3>NEAR US</h3>
+                <p class="work-role">Head of Ecosystem</p>
+              </div>
+            </div>
+            <p class="work-dates">Aug 2022 — Dec 2023</p>
           </div>
-          <div class="stat-card">
-            <span class="stat-prefix">$</span><span class="stat-number" data-count="20">0</span><span class="stat-suffix">B+</span>
-            <span class="stat-label">Peak TVL Managed</span>
+          <p class="work-summary">
+            Recruited to lead NEAR’s expansion across the United States and North America — deal flow, investor networks, grants, and market entry.
+          </p>
+          <ul class="work-points">
+            <li>Initiated the raise for a $50M Ecosystem Fund aimed at accelerating US growth.</li>
+            <li>Managed global investor networks across VCs, LPs, and market makers; established accelerator and incubator partnerships.</li>
+            <li>Led development of the wallet-agnostic standard for NEAR’s universal wallet selector.</li>
+          </ul>
+          <dl class="metric-row">
+            <div>
+              <dt>Fund</dt>
+              <dd>$50M US ecosystem</dd>
+            </div>
+            <div>
+              <dt>Market</dt>
+              <dd>United States</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="work-feature" data-reveal>
+          <div class="work-feature-top">
+            <div class="work-identity">
+              <img src="images/terra/terra_icon.svg" alt="" width="40" height="40" class="work-logo">
+              <div>
+                <h3>Terraform Labs &amp; LFG</h3>
+                <p class="work-role">Ecosystem Strategy · Head of Grants · TPM, Anchor</p>
+              </div>
+            </div>
+            <p class="work-dates">Dec 2021 — Jul 2022</p>
           </div>
-        </div>
+          <p class="work-summary">
+            Joined as Technical Product Manager for Anchor, then promoted twice — Head of Grants, then Ecosystem Strategy, Growth &amp; Partnerships — through a $70B+ peak ecosystem market cap.
+          </p>
+          <ul class="work-points">
+            <li>Scaled Anchor TVL from under $4B to $20B+ at peak — then the largest DeFi protocol across all chains.</li>
+            <li>Recruited 100+ projects and onboarded 20+ institutions; structured a $200M Avalanche treasury swap and $40M Washington Nationals sponsorship.</li>
+            <li>Launched Project Dawn and LFG grant frameworks against a $3.1B+ reserve, with milestone structures built for capital efficiency.</li>
+          </ul>
+          <dl class="metric-row">
+            <div>
+              <dt>Peak mcap</dt>
+              <dd>$70B+</dd>
+            </div>
+            <div>
+              <dt>Anchor TVL</dt>
+              <dd>$20B+</dd>
+            </div>
+            <div>
+              <dt>Projects</dt>
+              <dd>100+</dd>
+            </div>
+          </dl>
+        </article>
       </div>
-    </div>
-  </section>
 
-  <!-- Experience Section -->
-  <section class="section section-dark" id="experience">
-    <div class="container">
-      <div class="section-label" data-animate="fade-up">02 / Experience</div>
-      <h2 class="section-heading" data-animate="fade-up" data-delay="100">Where I've Built</h2>
-
-      <div class="timeline" id="timeline">
-        <div class="timeline-line" id="timelineLine"></div>
-
-        <!-- VentureDNA -->
-        <div class="timeline-item" data-animate="fade-up">
-          <div class="timeline-marker"></div>
-          <div class="timeline-card">
-            <button class="timeline-toggle" aria-expanded="false" aria-controls="exp-venturedna">
-              <div class="timeline-header">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div class="timeline-company-logo" style="width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;">
-                    <img src="images/venturedna/venturedna_icon.png" alt="VentureDNA" style="width: 100%; height: 100%; object-fit: contain;">
-                  </div>
-                  <div>
-                    <h3>VentureDNA</h3>
-                    <p class="timeline-role">Director of Crypto & Digital Assets</p>
-                  </div>
-                </div>
-                <div class="timeline-header-right">
-                  <span class="timeline-date">Jun 2025 — Present</span>
-                  <span class="timeline-chevron" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                  </span>
-                </div>
-              </div>
-              <p class="timeline-location">United States</p>
-              <p class="timeline-desc">Develop and oversee digital asset strategy, manage portfolio construction and deployment, and establish tools to empower PE funds, family offices, HNWIs, and other clients across the crypto landscape.</p>
-            </button>
-            <div class="timeline-details" id="exp-venturedna">
-              <div class="timeline-details-inner">
-                <ul class="timeline-detail-list">
-                  <li>Led the development of crypto venture fund strategy, blending institutional venture capital with crypto-native trading.</li>
-                  <li>Managed multi-strategy portfolio allocation across DeFi yield, venture investments, liquid trading, and opportunistic plays, while maintaining strict risk controls.</li>
-                  <li>Directed research and capital deployment in AI × Crypto, tokenized real-world assets, DeFi infrastructure, and restaking — sourcing 50+ venture opportunities.</li>
-                  <li>Implemented institutional-grade risk frameworks including VaR modeling, stress testing, multi-signature custody solutions, regulatory compliance protocols, and LP reporting infrastructure.</li>
-                  <li>Building out a 15+ person cross-functional team of research analysts, DeFi specialists, on-chain data analysts, and AI researchers, while establishing strategic partnerships with leading blockchain ecosystems, protocols, and industry service providers.</li>
-                </ul>
-                <div class="timeline-tags">
-                  <span>Venture Capital</span><span>Portfolio Management</span><span>DeFi</span><span>AI × Crypto</span><span>Risk Frameworks</span>
-                </div>
+      <div class="earlier" data-reveal>
+        <div class="earlier-head">
+          <h3>Earlier work</h3>
+          <p>Compact archive — the technical, legal, and ecosystem seats that set the foundation.</p>
+        </div>
+        <ul class="earlier-list">
+          <li>
+            <div class="earlier-org">
+              <img src="images/sei/sei_icon.svg" alt="" width="28" height="28">
+              <div>
+                <strong>Sei Labs</strong>
+                <span>Head of Ecosystem Success</span>
               </div>
             </div>
-          </div>
-        </div>
-
-        <!-- THORChain -->
-        <div class="timeline-item" data-animate="fade-up">
-          <div class="timeline-marker"></div>
-          <div class="timeline-card">
-            <button class="timeline-toggle" aria-expanded="false" aria-controls="exp-thorchain">
-              <div class="timeline-header">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div class="timeline-company-logo">
-                    <img src="images/thorchain/thorchain_icon.svg" alt="THORChain" style="width: 29px; height: 29px; object-fit: contain;">
-                  </div>
-                  <div>
-                    <h3>THORChain</h3>
-                    <p class="timeline-role">Head of Ecosystem</p>
-                  </div>
-                </div>
-                <div class="timeline-header-right">
-                  <span class="timeline-date">Apr 2024 — May 2025</span>
-                  <span class="timeline-chevron" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                  </span>
-                </div>
-              </div>
-              <p class="timeline-location">United States (Remote)</p>
-              <p class="timeline-desc">Led strategic ecosystem development, fundraising, and capital operations to drive adoption and growth for the leading cross-chain DeFi protocol.</p>
-            </button>
-            <div class="timeline-details" id="exp-thorchain">
-              <div class="timeline-details-inner">
-                <ul class="timeline-detail-list">
-                  <li>Incorporated THORChain's SPV-intended digital asset company operations and initiated negotiations for an upcoming NASDAQ listing (process currently underway).</li>
-                  <li>Directed development of THORChain's new App Layer, a flagship ecosystem expansion that launched during tenure.</li>
-                  <li>Personally raised ~$30M of the total $55M ecosystem development fund, leading all capital outreach, LP negotiations, and fundraising strategy.</li>
-                  <li>Managed and led negotiations for major team and project acquisitions, liquidity strategies, and cross-functional initiatives to enhance THORChain's cross-chain DeFi presence and financial sustainability.</li>
-                </ul>
-                <div class="timeline-tags">
-                  <span>Cross-Chain DeFi</span><span>Fundraising</span><span>App Layer</span><span>NASDAQ</span><span>$55M Fund</span>
-                </div>
+            <p class="earlier-blurb">Partnerships, liquidity, KOL and project onboarding, and capital for the Sei network.</p>
+            <span class="earlier-year">Jan–Apr 2024</span>
+          </li>
+          <li>
+            <div class="earlier-org">
+              <img src="images/goodwin/goodwin_icon.png" alt="" width="28" height="28">
+              <div>
+                <strong>Goodwin Procter LLP</strong>
+                <span>Science Advisor · Silicon Valley</span>
               </div>
             </div>
-          </div>
-        </div>
-
-        <!-- Sei Labs -->
-        <div class="timeline-item" data-animate="fade-up">
-          <div class="timeline-marker"></div>
-          <div class="timeline-card">
-            <button class="timeline-toggle" aria-expanded="false" aria-controls="exp-sei">
-              <div class="timeline-header">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div class="timeline-company-logo">
-                    <img src="images/sei/sei_icon.svg" alt="Sei Labs" style="width: 26px; height: 26px; object-fit: contain;">
-                  </div>
-                  <div>
-                    <h3>Sei Labs</h3>
-                    <p class="timeline-role">Head of Ecosystem Success</p>
-                  </div>
-                </div>
-                <div class="timeline-header-right">
-                  <span class="timeline-date">Jan 2024 — Apr 2024</span>
-                  <span class="timeline-chevron" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                  </span>
-                </div>
-              </div>
-              <p class="timeline-location">United States (Remote)</p>
-              <p class="timeline-desc">Led the Ecosystem Success team to foster growth for the Sei network and projects deployed on it, driving sustainable expansion through community engagement and strategic alliances.</p>
-            </button>
-            <div class="timeline-details" id="exp-sei">
-              <div class="timeline-details-inner">
-                <ul class="timeline-detail-list">
-                  <li>Supported development of special projects and raised exogenous funding to accelerate ecosystem growth.</li>
-                  <li>Introduced leadership to prominent KOLs and leading projects for potential deployment on Sei.</li>
-                  <li>Vetted projects and teams, negotiated and executed partnership agreements, and managed liquidity deployment and growth initiatives.</li>
-                  <li>Represented Sei at public engagements and industry events, elevating the protocol's profile across the broader blockchain community.</li>
-                </ul>
-                <div class="timeline-tags">
-                  <span>Layer 1</span><span>Ecosystem Growth</span><span>Partnerships</span><span>Community</span>
-                </div>
+            <p class="earlier-blurb">Patent and product counsel for Square, Circle, Silvergate, and Fortune 100 digital-tech clients.</p>
+            <span class="earlier-year">2019–21</span>
+          </li>
+          <li>
+            <div class="earlier-org">
+              <img src="images/mbhb/mbhb_icon.png" alt="" width="28" height="28">
+              <div>
+                <strong>MBHB</strong>
+                <span>Technical Advisor · Chicago</span>
               </div>
             </div>
-          </div>
-        </div>
-
-        <!-- NEAR -->
-        <div class="timeline-item" data-animate="fade-up">
-          <div class="timeline-marker"></div>
-          <div class="timeline-card">
-            <button class="timeline-toggle" aria-expanded="false" aria-controls="exp-near">
-              <div class="timeline-header">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div class="timeline-company-logo" style="width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;">
-                    <img src="images/near/near_icon_wht.svg" alt="NEAR" class="logo-dark" style="width: 100%; height: 100%; object-fit: contain;">
-                    <img src="images/near/near_icon.svg" alt="NEAR" class="logo-light" style="width: 100%; height: 100%; object-fit: contain;">
-                  </div>
-                  <div>
-                    <h3>NEAR US</h3>
-                    <p class="timeline-role">Head of Ecosystem for NEAR US</p>
-                  </div>
-                </div>
-                <div class="timeline-header-right">
-                  <span class="timeline-date">Aug 2022 — Dec 2023</span>
-                  <span class="timeline-chevron" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                  </span>
-                </div>
-              </div>
-              <p class="timeline-location">United States</p>
-              <p class="timeline-desc">Tasked with leading NEAR's charge into the United States market and beyond, coordinating all US deal flow and managing the global investor network across VCs, LPs, and market makers.</p>
-            </button>
-            <div class="timeline-details" id="exp-near">
-              <div class="timeline-details-inner">
-                <ul class="timeline-detail-list">
-                  <li>Coordinated all deal flow for the US market and managed global investor relationships including VCs, LPs, and market makers.</li>
-                  <li>Vetted project teams to determine viability and priority; administered grant allocations to pre-vetted and approved projects.</li>
-                  <li>Established accelerator and incubator partnerships to funnel high-quality builders into the NEAR ecosystem.</li>
-                  <li>Led development of the wallet-agnostic standard for NEAR's universal wallet selector.</li>
-                  <li>Initiated the raise for a novel $50M Ecosystem Fund to invest in the NEAR ecosystem and foster growth across the US market.</li>
-                </ul>
-                <div class="timeline-tags">
-                  <span>Layer 1</span><span>US Market Expansion</span><span>Grants</span><span>$50M Fund</span><span>Wallet Standards</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Terraform Labs -->
-        <div class="timeline-item" data-animate="fade-up">
-          <div class="timeline-marker"></div>
-          <div class="timeline-card">
-            <button class="timeline-toggle" aria-expanded="false" aria-controls="exp-terraform">
-              <div class="timeline-header">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div class="timeline-company-logo" style="width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;">
-                    <img src="images/terra/terra_icon.svg" alt="Terraform Labs" class="logo-dark" style="width: 100%; height: 100%; object-fit: contain;">
-                    <img src="images/terra/terra_icon.svg" alt="Terraform Labs" class="logo-light" style="width: 100%; height: 100%; object-fit: contain;">
-                  </div>
-                  <div>
-                    <h3>Terraform Labs &amp; LFG</h3>
-                    <p class="timeline-role">Ecosystem Strategy, Growth &amp; Partnerships · Head of Grants · TPM (Anchor)</p>
-                  </div>
-                </div>
-                <div class="timeline-header-right">
-                  <span class="timeline-date">Dec 2021 — Jul 2022</span>
-                  <span class="timeline-chevron" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                  </span>
-                </div>
-              </div>
-              <p class="timeline-location">United States (Remote)</p>
-              <p class="timeline-desc">Joined as Technical Product Manager for Anchor Protocol and was consecutively promoted twice — first to Head of Grants, then to Ecosystem Strategy, Growth &amp; Partnerships — contributing to a peak $70B+ Terra market cap.</p>
-            </button>
-            <div class="timeline-details" id="exp-terraform">
-              <div class="timeline-details-inner">
-              <div class="timeline-subrole">
-                <h4>Strategy, Growth &amp; Partnerships</h4>
-                <ul class="timeline-detail-list">
-                  <li>Actively participated in ecosystem strategy, managed product development and cohesion across the ecosystem, and advised TFL on strategic planning and partnerships.</li>
-                  <li>Coordinated with other ecosystems and large DeFi protocols to increase UST adoption and development on Terra L1.</li>
-                  <li>Worked with Terraform Capital and the Hackathon Team to allocate funds for new Terra-native projects and promote building on Terra.</li>
-                  <li>Successfully recruited 100+ new projects to build on Terra and onboarded nearly 20+ enterprise-level institutions for UST integration and adoption.</li>
-                  <li>Structured landmark partnerships including a $40M MLB Washington Nationals sponsorship and a $200M treasury swap with the Avalanche Foundation.</li>
-                </ul>
-              </div>
-              <div class="timeline-subrole">
-                <h4>Head of Grants (Terraform Labs &amp; Luna Foundation Guard)</h4>
-                <ul class="timeline-detail-list">
-                  <li>Designed and launched two novel grants programs: one for Terraform Labs (infrastructure grants — Project Dawn) and one for the Luna Foundation Guard (LFG) covering community growth, research, education, and unique projects.</li>
-                  <li>Actively negotiated grant agreement terms to prioritize capital efficiency and maximize project output across the $4B+ treasury.</li>
-                  <li>At its peak, LFG held $3.1B in reserves (primarily Bitcoin) with a target of $10B to back UST.</li>
-                </ul>
-              </div>
-              <div class="timeline-subrole">
-                <h4>Technical Product Manager — Anchor Protocol</h4>
-                <ul class="timeline-detail-list">
-                  <li>Led Anchor team to implement new tokenomics (Anchor V2), an improved liquidation queue, and novel backend operational and investment strategies.</li>
-                  <li>Grew Anchor's TVL from under $4B to over $12B+ at the time of promotion — ultimately reaching $20B+, making it the largest TVL across all chains at that time.</li>
-                </ul>
-              </div>
-              <div class="timeline-tags">
-                <span>$70B+ Market Cap</span><span>$20B+ TVL</span><span>Anchor Protocol</span><span>Grants</span><span>BD &amp; Partnerships</span>
-              </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Goodwin Procter -->
-        <div class="timeline-item" data-animate="fade-up">
-          <div class="timeline-marker"></div>
-          <div class="timeline-card">
-            <button class="timeline-toggle" aria-expanded="false" aria-controls="exp-goodwin">
-              <div class="timeline-header">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <!-- <div class="timeline-company-logo" style="width: 32px; height: 32px; background: #d97706; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: bold; font-size: 14px;">G</div> -->
-                  <div class="timeline-company-logo">
-                    <img src="images/goodwin/goodwin_icon.png" alt="Goodwin" class="logo-light" style="width: 100%; height: 100%; object-fit: contain;">
-                    <img src="images/goodwin/goodwin_icon.png" alt="Goodwin" class="logo-dark" style="width: 100%; height: 100%; object-fit: contain;">
-                  </div>
-                  <div>
-                    <h3>Goodwin Procter LLP</h3>
-                    <p class="timeline-role">Science Advisor</p>
-                  </div>
-                </div>
-                <div class="timeline-header-right">
-                  <span class="timeline-date">Aug 2019 — Aug 2021</span>
-                  <span class="timeline-chevron" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                  </span>
-                </div>
-              </div>
-              <p class="timeline-location">Silicon Valley, Redwood City, CA</p>
-              <p class="timeline-desc">Advised organizations on investments into digital technologies and product development, interfacing directly with leaders in fintech and blockchain including Square, Circle, and Silvergate Bank.</p>
-            </button>
-            <div class="timeline-details" id="exp-goodwin">
-              <div class="timeline-details-inner">
-                <ul class="timeline-detail-list">
-                  <li>Managed full-scope patent prosecution from drafting to grant for Fortune 100 companies across blockchain, P2P payment platforms, AI/ML, autonomous vehicles, healthcare technology, and digital privacy.</li>
-                  <li>Actively participated in strategic product planning, product cohesion analyses, and IP management for technology clients.</li>
-                  <li>Managed client correspondence and advisory decisions with engineering teams regarding comprehensive science and engineering matters.</li>
-                  <li>Researched deep market trends and advised clients on product development decisions, strategic roadmap targets, and go-to-market strategies to best achieve mass-market adoption.</li>
-                </ul>
-                <div class="timeline-tags">
-                  <span>Patent Law</span><span>Blockchain IP</span><span>Fintech</span><span>AI &amp; ML</span><span>Fortune 100</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- McDonnell Boehnen -->
-        <div class="timeline-item" data-animate="fade-up">
-          <div class="timeline-marker"></div>
-          <div class="timeline-card">
-            <button class="timeline-toggle" aria-expanded="false" aria-controls="exp-mbhb">
-              <div class="timeline-header">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div class="timeline-company-logo">
-                    <img src="images/mbhb/mbhb_icon.png" alt="MBHB" style="width: 24px; height: 24px; object-fit: contain; border-radius: 0;">
-                  </div>
-                  <div>
-                    <h3>McDonnell Boehnen Hulbert &amp; Berghoff LLP</h3>
-                    <p class="timeline-role">Technical Advisor</p>
-                  </div>
-                </div>
-                <div class="timeline-header-right">
-                  <span class="timeline-date">Jan 2018 — Aug 2019</span>
-                  <span class="timeline-chevron" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                  </span>
-                </div>
-              </div>
-              <p class="timeline-location">Chicago, IL 🇺🇸</p>
-              <p class="timeline-desc">Prepared and prosecuted patent applications directed to artificial intelligence, blockchain and distributed ledger technology for Fortune 100 companies.</p>
-            </button>
-            <div class="timeline-details" id="exp-mbhb">
-              <div class="timeline-details-inner">
-                <ul class="timeline-detail-list">
-                  <li>Drafted and prosecuted patent applications for Fortune 100 clients across AI, blockchain/DLT, software, cloud computing, and mechanical products.</li>
-                  <li>Developed deep expertise in blockchain and cryptographic distributed ledger patent strategy, building the foundational technical knowledge applied throughout later career in crypto.</li>
-                </ul>
-                <div class="timeline-tags">
-                  <span>Patent Prosecution</span><span>Blockchain</span><span>AI</span><span>Fortune 100</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
+            <p class="earlier-blurb">AI and blockchain patent prosecution for Fortune 100 companies.</p>
+            <span class="earlier-year">2018–19</span>
+          </li>
+        </ul>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Logo Ticker -->
-  <section class="section section-dark" id="partners">
-    <div class="logo-ticker" data-animate="fade-up" data-delay="120" aria-label="Company logo ticker">
-        <div class="logo-ticker-track">
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/venturedna/venturedna_logo.svg" alt="VentureDNA" class="logo-dark">
-              <img src="images/venturedna/venturedna_logo.svg" alt="VentureDNA" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/thorchain/thorchain_logo_wht.png" alt="THORChain" class="logo-dark">
-              <img src="images/thorchain/thorchain_logo.svg" alt="THORChain" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/sei/sei_logo_wht.png" alt="Sei Labs" class="logo-dark">
-              <img src="images/sei/sei_logo.png" alt="Sei Labs" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/near/near_logo_wht.svg" alt="NEAR" class="logo-dark">
-              <img src="images/near/near_logo.svg" alt="NEAR" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/terra/terra_logo_wht.svg" alt="Terraform Labs" class="logo-dark">
-              <img src="images/terra/terra_logo.svg" alt="Terraform Labs" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/goodwin/goodwin_logo_wht.png" alt="Goodwin" class="logo-dark">
-              <img src="images/goodwin/goodwin_logo.png" alt="Goodwin" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/mbhb/mbhb_logo_wht.png" alt="MBHB" class="logo-dark">
-              <img src="images/mbhb/mbhb_logo.png" alt="MBHB" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/venturedna/venturedna_logo.svg" alt="VentureDNA" class="logo-dark">
-              <img src="images/venturedna/venturedna_logo.svg" alt="VentureDNA" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/thorchain/thorchain_logo_wht.png" alt="THORChain" class="logo-dark">
-              <img src="images/thorchain/thorchain_logo.svg" alt="THORChain" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/sei/sei_logo_wht.png" alt="Sei Labs" class="logo-dark">
-              <img src="images/sei/sei_logo.png" alt="Sei Labs" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/near/near_logo_wht.svg" alt="NEAR" class="logo-dark">
-              <img src="images/near/near_logo.svg" alt="NEAR" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/terra/terra_logo_wht.svg" alt="Terraform Labs" class="logo-dark">
-              <img src="images/terra/terra_logo.svg" alt="Terraform Labs" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/goodwin/goodwin_logo_wht.png" alt="Goodwin" class="logo-dark">
-              <img src="images/goodwin/goodwin_logo.png" alt="Goodwin" class="logo-light">
-            </div>
-          </div>
-          <div class="logo-ticker-item">
-            <div class="logo-ticker-icon">
-              <img src="images/mbhb/mbhb_logo_wht.png" alt="MBHB" class="logo-dark">
-              <img src="images/mbhb/mbhb_logo.png" alt="MBHB" class="logo-light">
-            </div>
-          </div>
-        </div>
+    <section class="section section-labs" id="labs" aria-labelledby="labs-heading">
+      <div class="section-intro">
+        <p class="section-index"><span>02</span> Labs</p>
+        <h2 id="labs-heading">Builds &amp; systems</h2>
+        <p class="section-support">Where ecosystem operator craft meets autonomous agents and quantitative research.</p>
       </div>
-  </section>
 
-  <!-- Highlights / Impact Section -->
-  <section class="section" id="highlights">
-    <div class="container">
-      <div class="section-label" data-animate="fade-up">03 / Impact</div>
-      <h2 class="section-heading" data-animate="fade-up" data-delay="100">Career Highlights</h2>
-
-      <div class="highlights-grid" data-animate-stagger>
-        <div class="highlight-card" data-animate="fade-up" data-delay="100">
-          <div class="highlight-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-          </div>
-          <h3>$70B+ Peak Market Cap</h3>
-          <p>Contributed to ecosystem growth across protocols that collectively achieved over $70 billion in peak market capitalization.</p>
-        </div>
-        <div class="highlight-card" data-animate="fade-up" data-delay="200">
-          <div class="highlight-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-          </div>
-          <h3>$20B+ TVL Ecosystem</h3>
-          <p>Recruited and managed ecosystem partners powering over $20 billion in total value locked across DeFi protocols.</p>
-        </div>
-        <div class="highlight-card" data-animate="fade-up" data-delay="300">
-          <div class="highlight-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </div>
-          <h3>100+ Projects Recruited</h3>
-          <p>Onboarded over 100 projects spanning DeFi, wallets, aggregators, and infrastructure providers into major blockchain ecosystems.</p>
-        </div>
-        <div class="highlight-card" data-animate="fade-up" data-delay="400">
-          <div class="highlight-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          </div>
-          <h3>Global Ecosystem Leadership</h3>
-          <p>Led ecosystem strategy across Americas for multiple top-20 blockchain protocols, operating from Chicago, Miami, NYC, San Francisco, and Singapore.</p>
-        </div>
-        <div class="highlight-card" data-animate="fade-up" data-delay="500">
-          <div class="highlight-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-          </div>
-          <h3>Published Researcher</h3>
-          <p>Co-authored peer-reviewed papers published at ACM SIGCSE 2016 and IEEE RESPECT 2015 on CS education and diversity in computing.</p>
-        </div>
-        <div class="highlight-card" data-animate="fade-up" data-delay="600">
-          <div class="highlight-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          </div>
-          <h3>16+ Academic Awards</h3>
-          <p>President of Upsilon Pi Epsilon (CS Honor Society), 3.74 GPA at Marquette University, Dean's List, and multiple scholarships.</p>
-        </div>
+      <div class="labs-grid">
+        <article class="lab-item" data-reveal>
+          <p class="lab-kicker">JQuant Analytics</p>
+          <h3>Quantitative research tooling</h3>
+          <p>Independent research surfaces and models across digital assets, derivatives, and commodity markets — the lab behind jquant.co.</p>
+          <span class="lab-meta">Active</span>
+        </article>
+        <article class="lab-item" data-reveal>
+          <p class="lab-kicker">Agentic systems</p>
+          <h3>Autonomous AI workflows</h3>
+          <p>Local LLM inference pipelines and agent stacks for research, deal-flow triage, and operational memory across Web3 and fintech work.</p>
+          <span class="lab-meta">In production for personal ops</span>
+        </article>
+        <article class="lab-item" data-reveal>
+          <p class="lab-kicker">Capital &amp; strategy</p>
+          <h3>Selective advisory</h3>
+          <p>Ecosystem design, tokenomics, treasury, and multi-strategy liquidity counsel for founders and institutional operators.</p>
+          <span class="lab-meta">By introduction</span>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Skills / Expertise Section -->
-  <section class="section section-dark" id="skills">
-    <div class="container">
-      <div class="section-label" data-animate="fade-up">04 / Expertise</div>
-      <h2 class="section-heading" data-animate="fade-up" data-delay="100">Core Competencies</h2>
-      <div class="skills-grid" data-animate="fade-up" data-delay="200" id="skillsGrid">
-        <div class="skill-tag">Ecosystem Development</div>
-        <div class="skill-tag">Business Development</div>
-        <div class="skill-tag">DeFi Strategy</div>
-        <div class="skill-tag">Layer 1 / Layer 2</div>
-        <div class="skill-tag">Token Economics</div>
-        <div class="skill-tag">Validator Relations</div>
-        <div class="skill-tag">Exchange Listings</div>
-        <div class="skill-tag">Market Making</div>
-        <div class="skill-tag">Go-to-Market Strategy</div>
-        <div class="skill-tag">Institutional Partnerships</div>
-        <div class="skill-tag">Venture & Investments</div>
-        <div class="skill-tag">Cross-Chain Infrastructure</div>
-        <div class="skill-tag">Patent & IP Strategy</div>
-        <div class="skill-tag">Developer Ecosystem</div>
-        <div class="skill-tag">Grant Programs</div>
-        <div class="skill-tag">Crypto Fund Allocation</div>
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="section-intro">
+        <p class="section-index"><span>03</span> About</p>
+        <h2 id="about-heading">Operator with a technical spine</h2>
       </div>
-    </div>
-  </section>
 
-  <!-- Contact Section -->
-  <section class="section" id="contact">
-    <div class="contact-section-bg"></div>
-    <div class="container">
-      <div class="contact-wrapper" data-animate="fade-up">
-        <div class="section-label">05 / Contact</div>
-        <h2 class="contact-heading">Let's Build Together</h2>
-        <p class="contact-sub">Looking for a strategic partner to scale your protocol, grow your ecosystem, or navigate the crypto landscape? Let's talk.</p>
+      <div class="about-layout" data-reveal>
+        <div class="about-copy">
+          <p>
+            I scale protocols into self-sustaining ecosystems. A decade spanning computer science, patent prosecution, and ecosystem leadership — with close relationships across multinational organizations, venture firms, and builders in fintech, Web3, and AI. Public-facing work includes panels such as the Layer 1 Ecosystem Panel at the Harvard Blockchain Conference.
+          </p>
+          <p>
+            Most recently I directed crypto and digital assets at VentureDNA, after ecosystem leadership at THORChain, Sei, NEAR US, and Terraform Labs / LFG. In early 2026 I stepped back for family, settled estate affairs, and kept building — advising selectively and shipping autonomous AI and quantitative systems. With that chapter settled, I’m ready to re-enter the arena alongside an ambitious team.
+          </p>
+        </div>
+
+        <aside class="about-aside">
+          <p class="aside-label">Proof points</p>
+          <ul class="proof-list">
+            <li><strong>8+</strong> years scaling crypto ecosystems</li>
+            <li><strong>100+</strong> projects recruited</li>
+            <li><strong>$70B+</strong> peak ecosystem market cap</li>
+            <li><strong>$20B+</strong> peak Anchor TVL</li>
+            <li><strong>~$30M</strong> raised into THORChain’s fund</li>
+          </ul>
+
+          <p class="aside-label">Writing &amp; research</p>
+          <ul class="cred-list">
+            <li>ACM SIGCSE 2016 — <em>Multi-Track Programming Competitions with Scratch</em></li>
+            <li>IEEE RESPECT / Blocks and Beyond 2015 — <em>MUzECS</em></li>
+            <li>B.S. Computer Science, Marquette University (3.74 GPA)</li>
+            <li>President, Upsilon Pi Epsilon · Pre-Law Scholars · Pi Mu Epsilon</li>
+          </ul>
+
+          <p class="aside-label">Focus</p>
+          <p class="focus-line">Ecosystem strategy &amp; growth · Tokenomics &amp; capital formation · Institutional BD · Multi-strategy allocation · Grant architecture · Autonomous AI agents · IP &amp; patent strategy</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-panel" data-reveal>
+        <p class="section-index"><span>04</span> Contact</p>
+        <h2 id="contact-heading">Building something ambitious? Let’s talk.</h2>
+        <p class="section-support">Open to full-time ecosystem, partnerships, or crypto strategy seats — and selective advisory for teams that need the same.</p>
         <div class="contact-links">
-          <a href="https://linkedin.com/in/jasontarnold" target="_blank" rel="noopener" class="contact-link">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            LinkedIn
-          </a>
-          <a href="https://x.com/jquant_" target="_blank" rel="noopener" class="contact-link">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            @jquant_
-          </a>
-          <a href="https://t.me/JQuantAnalytics" target="_blank" rel="noopener" class="contact-link">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L8.31 13.617l-2.965-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.843.942z"/></svg>
-            Telegram
-          </a>
+          <a href="mailto:jasontimothyarnold@gmail.com">Email</a>
+          <a href="https://linkedin.com/in/jasontarnold" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://x.com/jquant_" target="_blank" rel="noopener noreferrer">X @jquant_</a>
+          <a href="https://t.me/JQuantAnalytics" target="_blank" rel="noopener noreferrer">Telegram</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>&copy; 2026 Jason T. Arnold</span>
-      <a href="https://jquant.co" class="footer-domain">jquant.co</a>
-      <span>🇺🇸 Chicago, IL</span>
-    </div>
+  <footer class="site-footer">
+    <p>© 2026 Jason T. Arnold · Chicago, IL</p>
+    <p><a href="https://jquant.co">jquant.co</a></p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=editorial3" defer></script>
 </body>
 </html>
